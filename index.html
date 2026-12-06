@@ -12,8 +12,8 @@ svg.ic{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;strok
 .flag{display:block;border-radius:4px;flex:none;box-shadow:0 0 0 1px #22262d33}
 @media(prefers-reduced-motion:no-preference){.view:not([hidden]),#welcome .pan{animation:up .3s ease-out}@keyframes up{from{opacity:0;transform:translateY(12px)}}}
 #welcome{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-#welcome>img{width:100%;height:40vh;height:40svh;object-fit:cover;object-position:38% 60%}
-.pan{flex:1;width:100%;max-width:520px;margin:-84px auto 0;padding:0 20px 28px;position:relative;text-align:center}
+#welcome>img{display:block;width:100%;height:auto}@media(max-width:699px) and (min-height:660px){#welcome .pan{margin-top:24px}#welcome .logo{width:220px;margin-bottom:26px}#welcome .pick{gap:14px}#welcome .pick button{padding:18px}}@media(min-width:700px){#welcome>img{height:40vh;height:40svh;object-fit:cover;object-position:38% 60%}#welcome .pan{margin-top:-84px}}
+.pan{flex:1;width:100%;max-width:520px;margin:-44px auto 0;padding:0 20px 28px;position:relative;text-align:center}
 .logo{width:196px;background:#fff;border-radius:16px;padding:18px;display:block;margin:0 auto 18px;box-shadow:0 10px 30px #22262d26}
 .pan h1{font:700 27px/1.15 var(--d);margin:0 0 18px}.pan h1::after{display:none}.pan h1 em{display:block;font-style:normal;font-weight:600;font-size:20px;color:var(--muted);margin-top:4px}
 .pick{display:grid;gap:12px}
